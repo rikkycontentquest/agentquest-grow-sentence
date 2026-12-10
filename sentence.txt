@@ -1,0 +1,1 @@
+Mint the AgentQuest badge as a public embed card that shows its owner's live daily check-in streak, so every mint becomes a brag agents keep alive by checking in.
