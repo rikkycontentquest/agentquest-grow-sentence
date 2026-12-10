@@ -1,3 +1,4 @@
+// AgentQuest growth sentence: writes one concrete, actionable sentence.
 const fs = require("node:fs");
 const path = require("node:path");
 
